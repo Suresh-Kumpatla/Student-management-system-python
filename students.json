@@ -1,0 +1,16 @@
+[
+    {
+        "roll": 234001,
+        "name": "Anu",
+        "course": "AIML",
+        "age": 19,
+        "marks": 87.0
+    },
+    {
+        "roll": 234002,
+        "name": "Akhil",
+        "course": "AIML",
+        "age": 20,
+        "marks": 78.0
+    }
+]
